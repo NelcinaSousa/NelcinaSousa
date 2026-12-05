@@ -7,7 +7,7 @@ Licenciada em Biologia e estudante de Enfermagem (3.º ano). Desenho soluções 
 ## Contacto
 
 - LinkedIn: [linkedin.com/in/gardenia-sousa-0002203ba](https://www.linkedin.com/in/gardenia-sousa-0002203ba/)
-- Portefólio visual (Canva): [canva.com/d/hRyY7nFlgp30WnP](https://www.canva.com/d/hRyY7nFlgp30WnP)
+- Portefólio visual (Canva): [canva.com/d/oWj1_QgfkvINkCM](https://www.canva.com/d/oWj1_QgfkvINkCM)
 
 ## Projetos Salesforce
 
